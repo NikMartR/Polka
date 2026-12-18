@@ -5,7 +5,7 @@
 
 - Сервер: Python, Flask, SQLite
 - Клиент: React, Vite
-- Видео: [docs/demo.mp4](docs/demo.mp4)
+- Видео: https://disk.360.yandex.com/i/LSbzvJ52LGbgLQ
 
 ## Как запустить
 
